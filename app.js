@@ -17,6 +17,7 @@ app.use("/", homeRoute);
 app.use('/', postRoute);
 app.use('/contact', contactRoute);
 
+
 app.listen(PORT, () => {
-  console.log(`Example app listening at https://localhost:${PORT}`);
+  console.log(`🚀 Server running at http://localhost:${PORT}`);
 });
