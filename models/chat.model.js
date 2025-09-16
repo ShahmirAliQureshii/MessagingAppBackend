@@ -1,5 +1,4 @@
 const mongoose = require("mongoose");
-const date = new Date().toString().slice(0, 21);
 
 const ChatSchema = new mongoose.Schema({
   messages: {
@@ -9,7 +8,6 @@ const ChatSchema = new mongoose.Schema({
   },
   date: {
     type: String,
-    default: date,
   },
 });
 const ChatModel = mongoose.model("Chat", ChatSchema);
